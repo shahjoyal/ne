@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bollywood Mania</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="loggedout">
+<header class="bar">
+  <div class="wrap">
+    <div class="brand">Bollywood Mania<small>Birthday party edition</small></div>
+    <div class="barright">
+      <span class="sync" id="sync" aria-live="polite">All changes saved</span>
+      <div class="tabs" role="tablist" aria-label="Mode">
+        <button class="tab" role="tab" id="tab-host" aria-selected="true" data-mode="host">Host mode</button>
+        <button class="tab" role="tab" id="tab-play" aria-selected="false" data-mode="play">Game mode</button>
+      </div>
+      <button class="btn small ghost" id="logout">Log out</button>
+    </div>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<script src="/app.js"></script>
+</body>
+</html>
